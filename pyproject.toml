@@ -1,0 +1,27 @@
+[project]
+name = "poml"
+version = "0.1.0"
+description = "Computational Independence of Inference-Proof Pairs: empirical experiments"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "torchvision",
+    "diffusers",
+    "transformers",
+    "accelerate",
+    "safetensors",
+    "pytorch-pretrained-biggan",
+    "fvcore",
+    "ptflops",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+    "tqdm",
+    "jupyter",
+    "ipywidgets",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+dev = ["ruff", "pytest"]
